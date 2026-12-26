@@ -1,7 +1,7 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
-base: '/catcity/'
-// https://vitejs.dev/config/
+
 export default defineConfig({
+  base: '/catcity/',
   plugins: [react()],
 });

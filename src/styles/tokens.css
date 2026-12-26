@@ -1,0 +1,28 @@
+:root {
+  /* 粉彩可愛風色票 */
+  --bg-cream: #FFFDF7;
+  --bg-card: #FFFFFF;
+  --bg-soft: #F7F3EA;
+  --mint: #A8E6CF;
+  --mint-dark: #4CA982;
+  --coral: #FF9E7D;
+  --coral-dark: #E0704E;
+  --soft-blue: #89CFF0;
+  --soft-blue-dark: #4A90B8;
+  --butter: #FFD166;
+  --text-main: #3D352E;
+  --text-muted: #7C7267;
+  --border-soft: #EDE5D8;
+  --danger: #E56B6F;
+
+  /* 圓角與陰影 */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --shadow-card: 0 6px 20px rgba(61, 53, 46, 0.06);
+  --shadow-float: 0 8px 24px rgba(224, 112, 78, 0.25);
+
+  /* 版面尺寸 */
+  --sidebar-width: 220px;
+  --bottom-nav-height: 68px;
+}
